@@ -1,0 +1,52 @@
+{% extends 'base.html' %} <!-- Берём шаблон base.html и говорим: «Используем этот шаблон как основу». -->
+{% load static %}
+
+{% block title %}Tovarы{% endblock %}
+
+{% block content %} <!--место, куда мы вставляем то, что уникально для этой страницы.-->
+
+<!-- ГЛАВНЫЙ БЛОК (приветствие) -->
+<section class="zagolovok">
+    <h2>Добро пожаловать!</h2>
+    <p>Здесь вы найдете лучшие Tovarы!</p>
+    <a href="#tovary" class="btn">Смотреть товары</a>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА МАГАЗИНА -->
+<section class="advantages">
+    <div class="advantage">
+        <h4>Быстро</h4>
+        <p>Выбирай товар и получай его без долгого ожидания.</p>
+    </div>
+    <div class="advantage">
+        <h4>Удобно</h4>
+        <p>Всё нужное собрано на одной странице.</p>
+    </div>
+    <div class="advantage">
+        <h4>Надёжно</h4>
+        <p>Мы заботимся о каждом покупателе нашего магазина.</p>
+    </div>
+</section>
+
+<!-- СПИСОК ТОВАРОВ -->
+<section id="tovary" class="catalog">
+    <h2 class="section-title">Наши товары</h2>
+
+    <div class="tovary-grid">
+
+        <!-- ТОВАР 1 -->
+        <div class="Tovar">
+            <h3>донат</h3>
+            <img src="{% static 'img/донат.jpg' %}" alt="донат">
+            <p>
+               донать куда угодно и когда угодно.
+            </p>
+            <a href="#" class="btn btn-small">Выбрать</a>
+        </div>
+
+        <!-- Чтобы добавить новый товар, скопируй блок выше (от <div class="Tovar"> до </div>) и вставь сюда -->
+
+    </div>
+</section>
+
+{% endblock %}
